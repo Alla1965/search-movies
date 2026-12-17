@@ -1,5 +1,4 @@
-# Title
-Movie search app
+# Movie search app
 
 ## Description
 The app is designed to search for movies by:
