@@ -9,7 +9,7 @@ The app is designed to search for movies by:
 The app is designed for a wide range of users interested in movies.
 The project uses the TMDB API and is not an official TMDB product.
 
-##Features
+## Features
 -  Search for a movie by title;
 -  Filter by country and genre;
 -  Sort by rating or date;
@@ -24,8 +24,6 @@ The project uses the TMDB API and is not an official TMDB product.
 - Axios;
 - Tailwind CSS;
 - TMDB API.
-
-
 
 ## Project structure:
 - components — reusable components;
