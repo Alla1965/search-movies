@@ -11,12 +11,12 @@ The app is designed for a wide range of users interested in movies.
 The project uses the TMDB API and is not an official TMDB product.
 
 ## Features
-• Search for a movie by title;
-• Filter by country and genre;
-• Sort by rating or date;
-• View information about the movie and cast;
- • Load additional results;
-• Switch language and theme.
+- • Search for a movie by title;
+- • Filter by country and genre;
+- • Sort by rating or date;
+- • View information about the movie and cast;
+- • Load additional results;
+- • Switch language and theme.
  
 ## Technologies
 • React;
